@@ -1,0 +1,20 @@
+{
+  "name": "wonderyard",
+  "version": "0.1.0",
+  "description": "A yard of toys that turn into maths, physics and the game of Go. Make levels for one child; a solver plays each one first.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/wonderyard",
+  "repository": "https://github.com/mturacode/wonderyard",
+  "license": "MIT",
+  "keywords": [
+    "kids",
+    "education",
+    "math",
+    "physics",
+    "go",
+    "weiqi"
+  ]
+}

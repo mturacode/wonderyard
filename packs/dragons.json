@@ -1,0 +1,20 @@
+{
+  "title": "Dragon yard",
+  "lang": "en",
+  "hero": { "name": "Ember", "color": "#e2683c" },
+  "numbers": [
+    { "n": 8, "story": "Ember has 8 apples for breakfast. Every row must be full!" },
+    { "n": 11, "story": "11 today. Ember looks worried. Can you see why?" },
+    { "n": 16, "story": "16 apples hide a perfect square." },
+    { "n": 30, "story": "A feast of 30. How many ways to set the table?" }
+  ],
+  "toss": [
+    { "planet": "earth", "from": [2, 0.6], "goal": [10, 0.7], "walls": [], "stars": [[6, 3]], "story": "Ember can't fly yet. Throw!" },
+    { "planet": "earth", "from": [2, 0.6], "goal": [13, 0.7], "walls": [[6, 0, 1, 2.5], [9, 0, 1, 3.5]], "stars": [], "story": "Over both castle towers." },
+    { "planet": "moon", "from": [2, 0.6], "goal": [14, 5.6], "walls": [[13, 3.8, 2.2, 0.7]], "stars": [[8, 5]], "story": "A nest on the Moon. Gently now." }
+  ],
+  "go": [
+    { "size": 5, "black": [[2, 1], [1, 2], [2, 3]], "white": [[2, 2]], "story": "One breath left. Where?" },
+    { "size": 5, "black": [[1, 0], [0, 2]], "white": [[0, 1]], "story": "The cat went to the edge. Silly cat." }
+  ]
+}

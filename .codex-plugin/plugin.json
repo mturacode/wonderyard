@@ -1,0 +1,38 @@
+{
+  "name": "wonderyard",
+  "version": "0.1.0",
+  "description": "A yard of toys that turn into maths, physics and the game of Go. Make levels for one child; a solver plays each one first.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/wonderyard",
+  "repository": "https://github.com/mturacode/wonderyard",
+  "license": "MIT",
+  "keywords": [
+    "kids",
+    "education",
+    "math",
+    "physics",
+    "go",
+    "weiqi"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wonderyard",
+    "shortDescription": "Maths, physics and Go toys for one child",
+    "longDescription": "Writes a small set of levels around what a child loves, has a solver play every one, and builds a single offline HTML file with three toys: apple rows, a frog thrown with real gravity, and a small game of Go with cats.",
+    "developerName": "Turac",
+    "category": "Education",
+    "capabilities": [
+      "Makes levels for maths, physics and Go",
+      "Checks that every level can be won",
+      "Builds one offline HTML file"
+    ],
+    "websiteURL": "https://github.com/mturacode/wonderyard",
+    "defaultPrompt": [
+      "Make a wonderyard for a 6 year old who loves dragons"
+    ],
+    "brandColor": "#2F8A45"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "wonderyard",
+  "version": "0.1.0",
+  "description": "A yard of toys that turn into maths, physics and the game of Go. Make your own levels; a solver plays each one first.",
+  "type": "module",
+  "bin": { "wonderyard": "bin/wonderyard.js" },
+  "exports": "./src/pack.js",
+  "files": ["bin", "src", "skills", "packs", ".claude-plugin", ".codex-plugin", "PACK.md"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "build": "node bin/wonderyard.js build -o docs/index.html" },
+  "keywords": ["kids", "education", "math", "physics", "go", "weiqi", "baduk", "claude-code", "codex", "skill"],
+  "repository": "github:mturacode/wonderyard",
+  "homepage": "https://mturacode.github.io/wonderyard/",
+  "author": "Turac (https://github.com/mturacode)",
+  "license": "MIT"
+}

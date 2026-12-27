@@ -1,0 +1,15 @@
+{
+  "name": "wonderyard",
+  "description": "A yard of toys that turn into maths, physics and the game of Go. Make levels for one child; a solver plays each one first.",
+  "owner": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "plugins": [
+    {
+      "name": "wonderyard",
+      "source": "./",
+      "description": "A yard of toys that turn into maths, physics and the game of Go. Make levels for one child; a solver plays each one first."
+    }
+  ]
+}
